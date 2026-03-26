@@ -1,0 +1,4 @@
+.env
+__pycache__/
+data/bible_embeddings.json
+data/bible_embeddings_checkpoint.json
